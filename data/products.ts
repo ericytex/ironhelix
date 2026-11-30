@@ -9,6 +9,7 @@ export interface PublicProduct {
   category: string
   pricing: string
   url: string // internal path (e.g. "/pricing") or external URL
+  productPage: string // where the Products dropdown sends visitors
   external: boolean
   cta: string
   supportEmail: string
@@ -26,6 +27,7 @@ export const publicProducts: PublicProduct[] = [
     category: 'B2B infrastructure / DevTools',
     pricing: 'From $59/month',
     url: '/pricing',
+    productPage: '/#product-overview',
     external: false,
     cta: 'View pricing',
     supportEmail: 'support@ironhelixglobal.com',
@@ -41,6 +43,7 @@ export const publicProducts: PublicProduct[] = [
     category: 'Browser extension / subscription',
     pricing: 'Free plan; Pro $19.99/year',
     url: 'https://pinhawk.ironhelixglobal.com/',
+    productPage: 'https://pinhawk.ironhelixglobal.com/',
     external: true,
     cta: 'Visit PinHawk',
     supportEmail: 'pinhawk-support@ironhelixglobal.com',
