@@ -115,7 +115,7 @@ export default function PricingPage() {
                   </ul>
 
                   <a
-                    href={`mailto:sales@ironhelix.ai?subject=Data Architect: ${tier.name} Plan`}
+                    href={`mailto:info@ironhelixglobal.com?subject=Data Architect: ${tier.name} Plan`}
                     className={`w-full py-3 px-6 rounded-lg font-semibold transition-all duration-300 text-center inline-block ${
                       tier.highlighted
                         ? 'bg-teal-500 text-white hover:bg-teal-600'
@@ -141,7 +141,7 @@ export default function PricingPage() {
             Enterprise deployments, on-premise options, and custom SLAs. Contact our team.
           </p>
           <a 
-            href="mailto:sales@ironhelix.ai?subject=Data Architect - Enterprise Inquiry" 
+            href="mailto:info@ironhelixglobal.com?subject=Data Architect - Enterprise Inquiry" 
             className="bg-white text-slate-900 px-8 py-4 rounded-xl font-medium text-lg hover:bg-slate-100 transition-all duration-200 inline-block"
           >
             Contact Sales

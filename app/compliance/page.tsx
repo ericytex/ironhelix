@@ -184,13 +184,13 @@ export default function CompliancePage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
-              href="mailto:legal@ironhelix.ai?subject=Compliance Inquiry" 
+              href="mailto:info@ironhelixglobal.com?subject=Compliance Inquiry" 
               className="bg-white text-iron-blue px-8 py-4 rounded-lg font-semibold text-lg hover:bg-iron-teal hover:text-white transition-all duration-300 shadow-xl inline-block"
             >
               Contact Legal Team
             </a>
             <a 
-              href="mailto:security@ironhelix.ai?subject=Security Inquiry" 
+              href="mailto:support@ironhelixglobal.com?subject=Security Inquiry" 
               className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-iron-blue transition-all duration-300 inline-block"
             >
               Contact Security Team

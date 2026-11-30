@@ -63,7 +63,7 @@ export default function ComplianceStatement() {
                 </Link>
 
                 <a 
-                  href="mailto:legal@ironhelix.ai" 
+                  href="mailto:info@ironhelixglobal.com" 
                   className="inline-flex items-center justify-center bg-white border-2 border-gray-300 text-gray-700 px-6 py-3 rounded-lg hover:border-iron-blue hover:text-iron-blue transition-colors font-semibold"
                 >
                   <svg className="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">

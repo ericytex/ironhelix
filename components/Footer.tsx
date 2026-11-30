@@ -44,7 +44,7 @@ export default function Footer() {
             <ul className="space-y-3">
               <li><Link href="/about" className="text-sm hover:text-white transition-colors">About</Link></li>
               <li><Link href="/compliance" className="text-sm hover:text-white transition-colors">Compliance</Link></li>
-              <li><a href="mailto:support@ironhelix.ai" className="text-sm hover:text-white transition-colors">Contact</a></li>
+              <li><a href="mailto:support@ironhelixglobal.com" className="text-sm hover:text-white transition-colors">Contact</a></li>
             </ul>
           </div>
         </div>
@@ -62,8 +62,8 @@ export default function Footer() {
           </div>
           <div className="mt-6 space-y-2 text-sm text-slate-500">
             <p className="font-semibold text-slate-400">IRONHELIX AI TECHNOLOGIES CO. - SMC LIMITED</p>
-            <p>Registered office: Contact <a href="mailto:support@ironhelix.ai" className="hover:text-white transition-colors">support@ironhelix.ai</a> for address</p>
-            <p><a href="mailto:support@ironhelix.ai" className="hover:text-white transition-colors">support@ironhelix.ai</a></p>
+            <p>Registered office: Contact <a href="mailto:support@ironhelixglobal.com" className="hover:text-white transition-colors">support@ironhelixglobal.com</a> for address</p>
+            <p><a href="mailto:support@ironhelixglobal.com" className="hover:text-white transition-colors">support@ironhelixglobal.com</a></p>
           </div>
           <p className="text-xs text-slate-600 mt-4 max-w-2xl">
             IRONHELIX is the trading name of IRONHELIX AI TECHNOLOGIES CO. - SMC LIMITED. Data Architect is a structured infrastructure automation tool for software teams.

@@ -89,7 +89,7 @@ ALTER TABLE orders ALTER COLUMN region SET NOT NULL;`}
                 Data Architect is enterprise infrastructure software for development teams. It does not generate public-facing text, media, or user content. All outputs are structured artifacts (SQL, API specs, migration scripts) for use within customer-controlled engineering environments.
               </p>
               <p className="text-slate-700">
-                For full API documentation, migration guides, and integration support, contact <a href="mailto:support@ironhelix.ai" className="text-teal-600 hover:underline font-medium">support@ironhelix.ai</a>.
+                For full API documentation, migration guides, and integration support, contact <a href="mailto:support@ironhelixglobal.com" className="text-teal-600 hover:underline font-medium">support@ironhelixglobal.com</a>.
               </p>
             </section>
           </div>

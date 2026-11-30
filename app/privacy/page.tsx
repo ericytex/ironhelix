@@ -19,7 +19,7 @@ export default function PrivacyPage() {
                 <li><strong>Usage data:</strong> Feature usage, session duration, schema operations (for service improvement and support)</li>
                 <li><strong>Payment data:</strong> Processed exclusively by third-party payment processors (e.g., Paddle); we do not store full card numbers</li>
                 <li><strong>Technical data:</strong> IP address, browser type, device information, logs</li>
-                <li><strong>Support communications:</strong> Emails and tickets sent to support@ironhelix.ai</li>
+                <li><strong>Support communications:</strong> Emails and tickets sent to support@ironhelixglobal.com</li>
               </ul>
             </section>
 
@@ -44,7 +44,7 @@ export default function PrivacyPage() {
               <ul className="list-disc list-inside space-y-2 text-slate-700 ml-4">
                 <li><strong>Payment processing:</strong> Paddle or similar; processes payments; we receive transaction identifiers only</li>
                 <li><strong>Hosting & infrastructure:</strong> Vercel, AWS, or equivalent; stores application and database data</li>
-                <li><strong>Email:</strong> Domain-based email (support@ironhelix.ai, legal@ironhelix.ai); transactional and support communications</li>
+                <li><strong>Email:</strong> Domain-based email (support@ironhelixglobal.com, info@ironhelixglobal.com); transactional and support communications</li>
                 <li><strong>Analytics (optional):</strong> Aggregated, anonymized usage metrics for product improvement</li>
               </ul>
               <p className="text-slate-700 mt-4">
@@ -80,7 +80,7 @@ export default function PrivacyPage() {
                 <li><strong>Withdraw consent:</strong> Where processing is consent-based</li>
               </ul>
               <p className="text-slate-700 mt-4">
-                To exercise these rights, contact <a href="mailto:privacy@ironhelix.ai" className="text-teal-600 hover:underline font-medium">privacy@ironhelix.ai</a>. We will respond within 30 days.
+                To exercise these rights, contact <a href="mailto:info@ironhelixglobal.com" className="text-teal-600 hover:underline font-medium">info@ironhelixglobal.com</a>. We will respond within 30 days.
               </p>
             </section>
 
@@ -108,7 +108,7 @@ export default function PrivacyPage() {
             <section className="border-t border-slate-200 pt-8">
               <h2 className="text-xl font-bold text-slate-900 mb-4">Contact</h2>
               <div className="bg-slate-50 rounded-xl p-6 space-y-2">
-                <p className="text-slate-700"><strong>Privacy inquiries:</strong> <a href="mailto:privacy@ironhelix.ai" className="text-teal-600 hover:underline">privacy@ironhelix.ai</a></p>
+                <p className="text-slate-700"><strong>Privacy inquiries:</strong> <a href="mailto:info@ironhelixglobal.com" className="text-teal-600 hover:underline">info@ironhelixglobal.com</a></p>
                 <p className="text-slate-700"><strong>Legal entity:</strong> IRONHELIX AI TECHNOLOGIES CO. - SMC LIMITED</p>
                 <p className="text-slate-700"><strong>Website:</strong> <a href="https://ironhelixglobal.com" className="text-teal-600 hover:underline">ironhelixglobal.com</a></p>
               </div>

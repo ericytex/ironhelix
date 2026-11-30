@@ -94,7 +94,7 @@ export default function RefundPage() {
                 If you experience service disruptions or issues:
               </p>
               <ul className="list-disc list-inside space-y-2 text-gray-700 ml-4">
-                <li>Contact support immediately at <a href="mailto:support@ironhelix.ai" className="text-iron-accent hover:text-iron-accent-dark">support@ironhelix.ai</a></li>
+                <li>Contact support immediately at <a href="mailto:support@ironhelixglobal.com" className="text-iron-accent hover:text-iron-accent-dark">support@ironhelixglobal.com</a></li>
                 <li>We will investigate and resolve the issue promptly</li>
                 <li>Service credits or pro-rated refunds may be issued for verified downtime</li>
                 <li>Enterprise customers: refer to your SLA for specific terms</li>
@@ -105,7 +105,7 @@ export default function RefundPage() {
               <h2 className="text-2xl font-bold text-gray-900 mb-4">8. How to Request a Refund</h2>
               <p className="text-gray-700 mb-4">To request a refund:</p>
               <ol className="list-decimal list-inside space-y-2 text-gray-700 ml-4">
-                <li>Email <a href="mailto:refunds@ironhelix.ai" className="text-iron-accent hover:text-iron-accent-dark">refunds@ironhelix.ai</a> with your request</li>
+                <li>Email <a href="mailto:billing@ironhelixglobal.com" className="text-iron-accent hover:text-iron-accent-dark">billing@ironhelixglobal.com</a> with your request</li>
                 <li>Include your account email, product name, and reason for refund</li>
                 <li>Our team will review within 1-2 business days</li>
                 <li>If approved, refunds are processed within 5-10 business days</li>
@@ -155,8 +155,8 @@ export default function RefundPage() {
                 If you have questions about our Refund Policy, please contact us:
               </p>
               <div className="bg-gray-50 rounded-lg p-6 space-y-2">
-                <p className="text-gray-700"><strong>Refund Requests:</strong> <a href="mailto:refunds@ironhelix.ai" className="text-iron-accent hover:text-iron-accent-dark">refunds@ironhelix.ai</a></p>
-                <p className="text-gray-700"><strong>General Support:</strong> <a href="mailto:support@ironhelix.ai" className="text-iron-accent hover:text-iron-accent-dark">support@ironhelix.ai</a></p>
+                <p className="text-gray-700"><strong>Refund Requests:</strong> <a href="mailto:billing@ironhelixglobal.com" className="text-iron-accent hover:text-iron-accent-dark">billing@ironhelixglobal.com</a></p>
+                <p className="text-gray-700"><strong>General Support:</strong> <a href="mailto:support@ironhelixglobal.com" className="text-iron-accent hover:text-iron-accent-dark">support@ironhelixglobal.com</a></p>
                 <p className="text-gray-700"><strong>Website:</strong> <a href="https://ironhelixglobal.com" className="text-iron-accent hover:text-iron-accent-dark">ironhelixglobal.com</a></p>
               </div>
             </section>

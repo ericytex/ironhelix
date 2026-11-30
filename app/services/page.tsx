@@ -40,7 +40,7 @@ export default function ServicesPage() {
             </div>
           </div>
           <div className="mt-12 text-center">
-            <a href="mailto:sales@ironhelix.ai?subject=Data Architect - Professional Services" className="btn-accent inline-block">
+            <a href="mailto:info@ironhelixglobal.com?subject=Data Architect - Professional Services" className="btn-accent inline-block">
               Contact Sales
             </a>
           </div>

@@ -52,7 +52,7 @@ export default function SecurityGovernance() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </Link>
-            <a href="mailto:legal@ironhelix.ai?subject=Compliance Inquiry" className="btn-secondary inline-flex items-center justify-center">
+            <a href="mailto:info@ironhelixglobal.com?subject=Compliance Inquiry" className="btn-secondary inline-flex items-center justify-center">
               Contact Legal Team
             </a>
           </div>

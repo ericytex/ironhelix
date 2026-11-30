@@ -126,8 +126,8 @@ export default function TermsPage() {
             <section className="border-t border-slate-200 pt-8">
               <h2 className="text-xl font-bold text-slate-900 mb-4">Contact</h2>
               <div className="bg-slate-50 rounded-xl p-6 space-y-2">
-                <p className="text-slate-700"><strong>Legal:</strong> <a href="mailto:legal@ironhelix.ai" className="text-teal-600 hover:underline">legal@ironhelix.ai</a></p>
-                <p className="text-slate-700"><strong>Support:</strong> <a href="mailto:support@ironhelix.ai" className="text-teal-600 hover:underline">support@ironhelix.ai</a></p>
+                <p className="text-slate-700"><strong>Legal:</strong> <a href="mailto:info@ironhelixglobal.com" className="text-teal-600 hover:underline">info@ironhelixglobal.com</a></p>
+                <p className="text-slate-700"><strong>Support:</strong> <a href="mailto:support@ironhelixglobal.com" className="text-teal-600 hover:underline">support@ironhelixglobal.com</a></p>
                 <p className="text-slate-700"><strong>Company:</strong> IRONHELIX AI TECHNOLOGIES CO. - SMC LIMITED</p>
                 <p className="text-slate-700"><strong>Website:</strong> <a href="https://ironhelixglobal.com" className="text-teal-600 hover:underline">ironhelixglobal.com</a></p>
               </div>

@@ -22,7 +22,7 @@ export default function Header() {
           <Link href="/about" className="text-slate-600 hover:text-slate-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors">About</Link>
         </nav>
         <a 
-          href="mailto:sales@ironhelix.ai" 
+          href="mailto:info@ironhelixglobal.com" 
           className="bg-slate-900 hover:bg-slate-800 text-white px-5 py-2.5 rounded-xl text-sm font-medium transition-colors"
         >
           Contact Sales

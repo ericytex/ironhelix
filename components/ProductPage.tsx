@@ -412,7 +412,7 @@ export default function ProductPage({ product }: ProductPageProps) {
                 ))}
               </ul>
 
-              <a href="mailto:sales@ironhelix.ai" className="block w-full text-center btn-secondary">
+              <a href="mailto:info@ironhelixglobal.com" className="block w-full text-center btn-secondary">
                 Contact Sales
               </a>
             </div>
@@ -487,7 +487,7 @@ export default function ProductPage({ product }: ProductPageProps) {
                 </svg>
               </summary>
               <p className="mt-4 text-gray-700">
-                Yes! Save 20% by choosing annual billing. Contact us at sales@ironhelix.ai for custom annual enterprise pricing with additional discounts.
+                Yes! Save 20% by choosing annual billing. Contact us at info@ironhelixglobal.com for custom annual enterprise pricing with additional discounts.
               </p>
             </details>
           </div>

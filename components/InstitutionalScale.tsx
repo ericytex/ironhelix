@@ -60,7 +60,7 @@ export default function InstitutionalScale() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
               </Link>
-              <a href="mailto:sales@ironhelix.ai" className="btn-secondary inline-flex items-center justify-center">
+              <a href="mailto:info@ironhelixglobal.com" className="btn-secondary inline-flex items-center justify-center">
                 Contact Sales
               </a>
             </div>
@@ -108,7 +108,7 @@ export default function InstitutionalScale() {
             <Link href="/pricing" className="bg-white text-slate-900 px-8 py-4 rounded-xl font-medium text-lg hover:bg-slate-100 transition-all duration-200">
               View Pricing
             </Link>
-            <a href="mailto:sales@ironhelix.ai" className="bg-white/10 border border-white/30 text-white px-8 py-4 rounded-xl font-medium text-lg hover:bg-white/20 transition-all duration-200">
+            <a href="mailto:info@ironhelixglobal.com" className="bg-white/10 border border-white/30 text-white px-8 py-4 rounded-xl font-medium text-lg hover:bg-white/20 transition-all duration-200">
               Contact Sales
             </a>
           </div>

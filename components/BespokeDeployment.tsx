@@ -39,7 +39,7 @@ export default function BespokeDeployment() {
             </Link>
 
             <a 
-              href="mailto:sales@ironhelix.ai?subject=Technical Consultation Request" 
+              href="mailto:info@ironhelixglobal.com?subject=Technical Consultation Request" 
               className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-10 py-4 rounded-lg hover:bg-white hover:text-iron-blue transition-all duration-300 font-semibold text-lg inline-flex items-center justify-center"
             >
               <svg className="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">

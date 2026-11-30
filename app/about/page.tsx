@@ -167,7 +167,7 @@ export default function AboutPage() {
               View Pricing
             </Link>
             <a 
-              href="mailto:sales@ironhelix.ai" 
+              href="mailto:info@ironhelixglobal.com" 
               className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-iron-blue transition-all duration-300 inline-block"
             >
               Contact Sales
