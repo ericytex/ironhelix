@@ -14,7 +14,8 @@ export default function Header() {
           <span className="text-slate-900 text-lg font-semibold">Data Architect</span>
         </Link>
         <nav className="hidden md:flex items-center space-x-1">
-          <Link href="/#product-overview" className="text-slate-600 hover:text-slate-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors">Product</Link>
+          <Link href="/#products" className="text-slate-600 hover:text-slate-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors">Products</Link>
+          <Link href="/#product-overview" className="text-slate-600 hover:text-slate-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors">Data Architect</Link>
           <Link href="/docs" className="text-slate-600 hover:text-slate-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors">Docs</Link>
           <Link href="/pricing" className="text-slate-600 hover:text-slate-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors">Pricing</Link>
           <Link href="/compliance" className="text-slate-600 hover:text-slate-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors">Compliance</Link>

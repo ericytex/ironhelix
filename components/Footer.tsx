@@ -26,6 +26,7 @@ export default function Footer() {
               <li><Link href="/#product-overview" className="text-sm hover:text-white transition-colors">Overview</Link></li>
               <li><Link href="/docs" className="text-sm hover:text-white transition-colors">Docs</Link></li>
               <li><Link href="/#security-governance" className="text-sm hover:text-white transition-colors">Security & Governance</Link></li>
+              <li><Link href="/#products" className="text-sm hover:text-white transition-colors">All Products</Link></li>
               <li><Link href="/pricing" className="text-sm hover:text-white transition-colors">Pricing</Link></li>
             </ul>
           </div>

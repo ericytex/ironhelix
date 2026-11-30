@@ -89,7 +89,7 @@ export default function AboutPage() {
               What We Build
             </h2>
             <p className="text-xl text-gray-600">
-              Data Architect &mdash; database lifecycle automation
+              Data Architect (database lifecycle automation) and PinHawk (Pinterest research extension). <a href="/#products" className="text-iron-accent">See all products</a>
             </p>
           </div>
 
