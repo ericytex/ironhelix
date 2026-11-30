@@ -50,7 +50,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">Security First</h3>
               <p className="text-gray-600">
-                SOC 2, ISO 27001, and GDPR compliant. Enterprise-grade security for regulated environments.
+                Encryption in transit and at rest, role-based access, and audit logging, with privacy-aware design.
               </p>
             </div>
 

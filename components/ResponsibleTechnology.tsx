@@ -47,16 +47,16 @@ export default function ResponsibleTechnology() {
               <div className="text-sm text-gray-600">Non-Custodial</div>
             </div>
             <div className="bg-white rounded-xl p-6 shadow-iron hover:shadow-iron-lg transition-all duration-300 hover:-translate-y-1">
-              <div className="text-3xl font-bold text-iron-teal mb-2">SOC 2</div>
-              <div className="text-sm text-gray-600">Type II Certified</div>
+              <div className="text-3xl font-bold text-iron-teal mb-2">Audit Logs</div>
+              <div className="text-sm text-gray-600">Every Change Tracked</div>
             </div>
             <div className="bg-white rounded-xl p-6 shadow-iron hover:shadow-iron-lg transition-all duration-300 hover:-translate-y-1">
-              <div className="text-3xl font-bold text-iron-accent mb-2">ISO 27001</div>
-              <div className="text-sm text-gray-600">Certified</div>
+              <div className="text-3xl font-bold text-iron-accent mb-2">RBAC</div>
+              <div className="text-sm text-gray-600">Role-Based Access</div>
             </div>
             <div className="bg-white rounded-xl p-6 shadow-iron hover:shadow-iron-lg transition-all duration-300 hover:-translate-y-1">
-              <div className="text-3xl font-bold text-iron-teal mb-2">GDPR</div>
-              <div className="text-sm text-gray-600">Compliant</div>
+              <div className="text-3xl font-bold text-iron-teal mb-2">Privacy</div>
+              <div className="text-sm text-gray-600">By Design</div>
             </div>
           </div>
         </div>

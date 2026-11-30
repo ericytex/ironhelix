@@ -50,8 +50,8 @@ export default function Hero() {
               <div className="text-slate-400 text-sm">Structured Outputs</div>
             </div>
             <div className="text-center py-4 px-4 rounded-xl bg-white/5 border border-white/5">
-              <div className="text-xl font-semibold text-white mb-1">SOC 2</div>
-              <div className="text-slate-400 text-sm">Governance Ready</div>
+              <div className="text-xl font-semibold text-white mb-1">Audit Logs</div>
+              <div className="text-slate-400 text-sm">On Every Schema Change</div>
             </div>
           </div>
         </div>

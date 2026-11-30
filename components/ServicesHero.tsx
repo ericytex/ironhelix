@@ -70,9 +70,9 @@ export default function ServicesHero() {
                 </div>
                 
                 <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all hover:-translate-y-1">
-                  <div className="text-blue-200 text-sm font-semibold mb-2">COMPLIANCE</div>
-                  <div className="text-white text-4xl font-bold mb-1">SOC 2</div>
-                  <div className="text-iron-teal text-xs">Type II Certified</div>
+                  <div className="text-blue-200 text-sm font-semibold mb-2">GOVERNANCE</div>
+                  <div className="text-white text-4xl font-bold mb-1">Audit Logs</div>
+                  <div className="text-iron-teal text-xs">Every Schema Change</div>
                 </div>
                 
                 <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:bg-white/10 transition-all hover:-translate-y-1">

@@ -62,17 +62,12 @@ export default function Footer() {
           </div>
           <div className="mt-6 space-y-2 text-sm text-slate-500">
             <p className="font-semibold text-slate-400">IRONHELIX AI TECHNOLOGIES CO. - SMC LIMITED</p>
-            <p>Registration number: [Add your company registration number]</p>
             <p>Registered office: Contact <a href="mailto:support@ironhelix.ai" className="hover:text-white transition-colors">support@ironhelix.ai</a> for address</p>
             <p><a href="mailto:support@ironhelix.ai" className="hover:text-white transition-colors">support@ironhelix.ai</a></p>
           </div>
           <p className="text-xs text-slate-600 mt-4 max-w-2xl">
             IRONHELIX is the trading name of IRONHELIX AI TECHNOLOGIES CO. - SMC LIMITED. Data Architect is a structured infrastructure automation tool for software teams.
           </p>
-          <div className="flex gap-3 mt-4">
-            <span className="text-xs font-medium text-slate-600 bg-slate-800 px-2.5 py-1 rounded">ISO 27001</span>
-            <span className="text-xs font-medium text-slate-600 bg-slate-800 px-2.5 py-1 rounded">SOC 2 TYPE II</span>
-          </div>
         </div>
       </div>
     </footer>

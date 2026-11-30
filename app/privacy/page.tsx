@@ -62,7 +62,7 @@ export default function PrivacyPage() {
                 <li>Role-based access controls (RBAC) for all platform access</li>
                 <li>Audit logging of schema changes and administrative actions</li>
                 <li>Regular security assessments and penetration testing</li>
-                <li>SOC 2 Type II and ISO 27001 aligned practices</li>
+                <li>Security practices informed by industry frameworks</li>
               </ul>
             </section>
 
@@ -110,7 +110,7 @@ export default function PrivacyPage() {
               <div className="bg-slate-50 rounded-xl p-6 space-y-2">
                 <p className="text-slate-700"><strong>Privacy inquiries:</strong> <a href="mailto:privacy@ironhelix.ai" className="text-teal-600 hover:underline">privacy@ironhelix.ai</a></p>
                 <p className="text-slate-700"><strong>Legal entity:</strong> IRONHELIX AI TECHNOLOGIES CO. - SMC LIMITED</p>
-                <p className="text-slate-700"><strong>Website:</strong> <a href="https://ironhelix.vercel.app" className="text-teal-600 hover:underline">ironhelix.vercel.app</a></p>
+                <p className="text-slate-700"><strong>Website:</strong> <a href="https://ironhelixglobal.com" className="text-teal-600 hover:underline">ironhelixglobal.com</a></p>
               </div>
             </section>
           </div>

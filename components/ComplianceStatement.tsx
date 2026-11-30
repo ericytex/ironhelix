@@ -40,19 +40,6 @@ export default function ComplianceStatement() {
                 </p>
               </div>
 
-              {/* Certifications */}
-              <div className="flex flex-wrap gap-4 mb-6">
-                <div className="bg-white border border-gray-200 px-4 py-2 rounded-lg">
-                  <span className="text-sm font-semibold text-gray-700">SOC 2 Type II</span>
-                </div>
-                <div className="bg-white border border-gray-200 px-4 py-2 rounded-lg">
-                  <span className="text-sm font-semibold text-gray-700">ISO 27001</span>
-                </div>
-                <div className="bg-white border border-gray-200 px-4 py-2 rounded-lg">
-                  <span className="text-sm font-semibold text-gray-700">GDPR Compliant</span>
-                </div>
-              </div>
-
               {/* Buttons */}
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link 

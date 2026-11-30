@@ -30,7 +30,7 @@ export default function InstitutionalScale() {
                 </svg>
                 <div>
                   <span className="font-semibold text-slate-900">Enterprise Security:</span>
-                  <span className="text-slate-600"> SOC 2 Type II, ISO 27001, and GDPR compliant</span>
+                  <span className="text-slate-600"> Encryption, role-based access, and audit logging</span>
                 </div>
               </li>
               <li className="flex items-start">
@@ -80,13 +80,13 @@ export default function InstitutionalScale() {
                   </div>
                 </div>
                 <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white rounded-full px-5 py-2.5 shadow-md border border-slate-100">
-                  <span className="text-sm font-semibold text-slate-700">SOC 2</span>
+                  <span className="text-sm font-semibold text-slate-700">Audit Logs</span>
                 </div>
                 <div className="absolute top-1/4 -right-4 bg-white rounded-full px-5 py-2.5 shadow-md border border-slate-100">
-                  <span className="text-sm font-semibold text-slate-700">ISO 27001</span>
+                  <span className="text-sm font-semibold text-slate-700">RBAC</span>
                 </div>
                 <div className="absolute bottom-1/4 -left-4 bg-white rounded-full px-5 py-2.5 shadow-md border border-slate-100">
-                  <span className="text-sm font-semibold text-slate-700">GDPR</span>
+                  <span className="text-sm font-semibold text-slate-700">Encryption</span>
                 </div>
                 <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 bg-white rounded-full px-5 py-2.5 shadow-md border border-slate-100">
                   <span className="text-sm font-semibold text-slate-700">24/7 Support</span>

@@ -157,7 +157,7 @@ export default function RefundPage() {
               <div className="bg-gray-50 rounded-lg p-6 space-y-2">
                 <p className="text-gray-700"><strong>Refund Requests:</strong> <a href="mailto:refunds@ironhelix.ai" className="text-iron-accent hover:text-iron-accent-dark">refunds@ironhelix.ai</a></p>
                 <p className="text-gray-700"><strong>General Support:</strong> <a href="mailto:support@ironhelix.ai" className="text-iron-accent hover:text-iron-accent-dark">support@ironhelix.ai</a></p>
-                <p className="text-gray-700"><strong>Website:</strong> <a href="https://ironhelix.vercel.app" className="text-iron-accent hover:text-iron-accent-dark">ironhelix.vercel.app</a></p>
+                <p className="text-gray-700"><strong>Website:</strong> <a href="https://ironhelixglobal.com" className="text-iron-accent hover:text-iron-accent-dark">ironhelixglobal.com</a></p>
               </div>
             </section>
 

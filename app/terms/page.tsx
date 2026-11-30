@@ -129,7 +129,7 @@ export default function TermsPage() {
                 <p className="text-slate-700"><strong>Legal:</strong> <a href="mailto:legal@ironhelix.ai" className="text-teal-600 hover:underline">legal@ironhelix.ai</a></p>
                 <p className="text-slate-700"><strong>Support:</strong> <a href="mailto:support@ironhelix.ai" className="text-teal-600 hover:underline">support@ironhelix.ai</a></p>
                 <p className="text-slate-700"><strong>Company:</strong> IRONHELIX AI TECHNOLOGIES CO. - SMC LIMITED</p>
-                <p className="text-slate-700"><strong>Website:</strong> <a href="https://ironhelix.vercel.app" className="text-teal-600 hover:underline">ironhelix.vercel.app</a></p>
+                <p className="text-slate-700"><strong>Website:</strong> <a href="https://ironhelixglobal.com" className="text-teal-600 hover:underline">ironhelixglobal.com</a></p>
               </div>
             </section>
           </div>
